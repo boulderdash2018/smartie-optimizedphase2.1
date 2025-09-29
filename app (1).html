@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartIE Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    
+    
+
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+    <!-- Presentation Page -->
+    <div id="presentation" class="centered-container">
+        <div class="presentation-box">
+            <h1 class="logo">SmartIE</h1>
+            <p class="description">
+                The best platform for IE Madrid students.  
+                Get access to past exams, study materials, and smart revision tools.
+            </p>
+            <button class="primary-btn" onclick="showLogin()">Start Revising Smarter</button>
+        </div>
+    </div>
+
+    <!-- Sidebar Navigation (Hidden Until Login) -->
+    <nav id="navbar" class="sidebar" style="display: none;">
+        <button onclick="navigate('offers')">Offers</button>
+        <button onclick="navigate('courses')">My Courses</button>
+        <button onclick="navigate('myinfo')">My Information</button>
+        <button id="adminButton" style="display: none;" onclick="navigate('admin')">Admin Panel</button>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </nav>
+
+    <!-- Main Content -->
+    <div id="app"></div>
+
+    <div id="course-summary" style="display: none;">
+        <div class="summary-content">
+            <h2>Course Summary</h2>
+            <div class="summary-text">
+                <p>Marketing Fundamentals is a very theoretical subject, in which you'll mainly have to learn definitions. Depending on the teacher, there will be <strong>two different types of exam</strong>:</p>
+                <ul>
+                    <li><strong>50 multiple choice questions</strong></li>
+                    <li><strong>40% multiple choice and 60% open-ended questions</strong> (3 questions of 20% each)</li>
+                </ul>
+                
+                <p>In combination with your teacher's lessons or the book, this section will give you <strong>everything you need to know for your exams</strong>. Below you'll find all the definitions from the book/course (it's important to know these sentence formulations because the exams are based on them).</p>
+                
+                <p>Knowing ourselves that these definitions can be unclear and difficult to remember, we've added to each definition <strong>a simpler explanation with examples</strong> for each situation.</p>
+                
+                <p>Once you're comfortable with these terms, you'll be able to practice in the exercise section. We've included:</p>
+                <ul>
+                    <li><strong>A quiz with 3 levels of difficulty</strong> to help you practice with the definitions</li>
+                    <li><strong>Midterm and final exams from previous years</strong> - these are probably the closest versions of what you will get</li>
+                </ul>
+                
+                <p>You'll find all your submissions in the <strong>progress section</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script defer src="./app.js"></script>
+</body>
+</html>
